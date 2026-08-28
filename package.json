@@ -1,0 +1,15 @@
+{
+  "name": "saucedemo-e2e",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript E2E automation for saucedemo.com (QA take-home, Part 3)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.5.0"
+  }
+}
